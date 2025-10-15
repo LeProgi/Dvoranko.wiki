@@ -11,7 +11,7 @@
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
 
-##### Tim: L-A-10.01
+##### Tim: TG10.1
 ##### Ime tima : LeProgi
 ##### Članovi: Vid Martin Lulić, Dino Maras, Borna Navratil, Eva Huljaj, Matija Vandek, Ivan Vučak
 
