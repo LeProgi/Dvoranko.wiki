@@ -14,6 +14,14 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 > * diskusija o vlastitoj ideji kao temi projekta te sastavljanje prijedloga
 > * inicijalna i okvirna podjela članova tima po ulogama
 
+2. sastanak
+* Datum: 16. listopada 2025.
+* Prisustvovali: V.M.Lulić, B.Navratil, I.Vučak, E.Huljaj
+* Teme sastanka:
+> * određeni funkcionalni i nefunkcionalni zahtjevi
+> * daljnja razrada funkcionalnosti aplikacije
+> * razrada strukture baze podataka
+
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
