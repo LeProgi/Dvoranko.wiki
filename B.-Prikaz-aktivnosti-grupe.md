@@ -22,6 +22,16 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 > * daljnja razrada funkcionalnosti aplikacije
 > * razrada strukture baze podataka
 
+3. sastanak
+* Datum: 3. studenoga 2025.
+* Prisustvovali: V.M.Lulić, B.Navratil, I.Vučak, E.Huljaj, D.Maras, M.Vandek
+* Teme sastanka:
+> * definirani obrasci uporabe
+> * definiran način implementacije Google Maps API funkcionalnosti
+> * određene potrebne promjene u izgledu web-aplikacije 
+>> * kako pristupamo login stranici
+>> * popis dvorana prebaciti na početnu stranicu
+
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
