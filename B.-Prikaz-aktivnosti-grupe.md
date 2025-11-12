@@ -46,9 +46,9 @@ _**Kontinuirano osvježavanje**_
 
 | Komponente                         | Vid Martin Lulić | Eva Huljaj | Dino Maras | Ivan Vučak | Matija Vandek | Borna Navratil |
 |------------------------------------|------------------|------------|------------|------------|---------------|----------------|
-| Upravljanje projektom              |                  |            |            |            |               |                |
+| Upravljanje projektom              |          1        |            |            |            |               |                |
 | Opis projektnog zadatka            |                  |            |            |            |               |                |
-| Funkcionalni zahtjevi              |                  |            |            |            |               |                |
+| Funkcionalni zahtjevi              |          1        |            |            |            |               |                |
 | Opis pojedinih obrazaca            |                  |            |            |            |               |                |
 | Dijagram obrazaca                  |                  |            |            |            |               |                |
 | Sekvencijski dijagrami             |                  |            |            |            |               |                |
@@ -68,13 +68,13 @@ _**Kontinuirano osvježavanje**_
 | Popis literature                   |                  |            |            |            |               |                |
 | Uređivanje dokumentacije           |                  |            |            |            |               |                |
 | Izrada korisničkog sučelja         |                  |            |            |            |               |                |
-| Izrada programske potpore          |                  |            |            |            |               |                |
+| Izrada programske potpore          |          18        |            |            |            |               |                |
 | Izrada baze podataka               |                  |            |            |            |               |                |
 | Spajanje s bazom podataka          |                  |            |            |            |               |                |
 | Izrada prezentacije                |                  |            |            |            |               |                |
 | Dizajn korisničkog sučelja         |                  |            |            |            |               |                |
-
-
+| Pregledavanje dokumentacije        |           1.5       |            |            |            |               |                |
+| Puštanje aplikacije u pogon        |          5        |            |            |            |               |                |
 
 # Dijagram pregleda promjena 
 
