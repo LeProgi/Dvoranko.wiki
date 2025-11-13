@@ -49,13 +49,13 @@ _**Kontinuirano osvježavanje**_
 | Upravljanje projektom              |          1       |            |            |            |               |                |
 | Opis projektnog zadatka            |                  |      6     |            |            |               |                |
 | Funkcionalni zahtjevi              |          1       |      4.5   |            |     1.5    |               |        2       |
-| Opis pojedinih obrazaca            |                  |      1     |      5      |            |               |                |
-| Dijagram obrazaca                  |                  |            |      2      |            |               |                |
-| Sekvencijski dijagrami             |                  |            |     3       |            |               |                |
+| Opis pojedinih obrazaca            |                  |      1     |      5     |            |               |                |
+| Dijagram obrazaca                  |                  |            |      2.5   |            |               |                |
+| Sekvencijski dijagrami             |                  |            |     3.5    |            |               |                |
 | Opis ostalih zahtjeva              |                  |      1     |            |            |               |                |
 | Arhitektura i dizajn sustava       |                  |            |            |       4    |               |                |
 | Baza podataka                      |                  |            |            |      5     |               |                |
-| Dijagram razreda                   |                  |            |            |            |               |                |
+| Dijagram razreda                   |                  |            |      2     |            |               |                |
 | Dijagram stanja                    |                  |            |            |            |               |                |
 | Dijagram aktivnosti                |                  |            |            |            |               |                |
 | Dijagram komponenti                |                  |            |            |            |               |                |
@@ -66,14 +66,14 @@ _**Kontinuirano osvježavanje**_
 | Sastanci                           |         5        |     5      |     5      |     5      |      5        |       5        |
 | Zaključak i budući rad             |                  |            |            |            |               |                |
 | Popis literature                   |                  |            |            |            |               |                |
-| Uređivanje dokumentacije           |                  |            |      1      |            |               |                |
+| Uređivanje dokumentacije           |                  |            |      1     |            |               |                |
 | Izrada korisničkog sučelja         |                  |    20      |            |            |               |       10       |
-| Izrada programske potpore          |          18      |            |      8      |            |               |                |
+| Izrada programske potpore          |          18      |            |      9     |            |               |                |
 | Izrada baze podataka               |                  |            |            |            |               |                |
 | Spajanje s bazom podataka          |                  |            |            |            |               |                |
 | Izrada prezentacije                |                  |            |            |            |               |                |
 | Dizajn korisničkog sučelja         |                  |      4     |            |            |               |                |
-| Pregledavanje dokumentacije        |           1.5    |     1      |      1.5      |            |               |                |
+| Pregledavanje dokumentacije        |           1.5    |     1      |      1.5   |            |               |                |
 | Puštanje aplikacije u pogon        |          5       |            |            |     17     |               |                |
 
 # Dijagram pregleda promjena 
