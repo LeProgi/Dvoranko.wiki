@@ -48,7 +48,7 @@ _**Kontinuirano osvježavanje**_
 |------------------------------------|------------------|------------|------------|------------|---------------|----------------|
 | Upravljanje projektom              |          1       |            |            |            |               |                |
 | Opis projektnog zadatka            |                  |      6     |            |            |               |                |
-| Funkcionalni zahtjevi              |          1       |      4.5   |            |     1.5    |               |                |
+| Funkcionalni zahtjevi              |          1       |      4.5   |            |     1.5    |               |        2       |
 | Opis pojedinih obrazaca            |                  |      1     |            |            |               |                |
 | Dijagram obrazaca                  |                  |            |            |            |               |                |
 | Sekvencijski dijagrami             |                  |            |            |            |               |                |
@@ -67,7 +67,7 @@ _**Kontinuirano osvježavanje**_
 | Zaključak i budući rad             |                  |            |            |            |               |                |
 | Popis literature                   |                  |            |            |            |               |                |
 | Uređivanje dokumentacije           |                  |            |            |            |               |                |
-| Izrada korisničkog sučelja         |                  |    20      |            |            |               |                |
+| Izrada korisničkog sučelja         |                  |    20      |            |            |               |       10       |
 | Izrada programske potpore          |          18      |            |            |            |               |                |
 | Izrada baze podataka               |                  |            |            |            |               |                |
 | Spajanje s bazom podataka          |                  |            |            |            |               |                |
