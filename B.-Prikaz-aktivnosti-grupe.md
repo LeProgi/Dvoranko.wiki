@@ -46,15 +46,15 @@ _**Kontinuirano osvježavanje**_
 
 | Komponente                         | Vid Martin Lulić | Eva Huljaj | Dino Maras | Ivan Vučak | Matija Vandek | Borna Navratil |
 |------------------------------------|------------------|------------|------------|------------|---------------|----------------|
-| Upravljanje projektom              |          1        |            |            |            |               |                |
+| Upravljanje projektom              |          1       |            |            |            |               |                |
 | Opis projektnog zadatka            |                  |            |            |            |               |                |
-| Funkcionalni zahtjevi              |          1        |            |            |            |               |                |
+| Funkcionalni zahtjevi              |          1       |            |            |     1.5    |               |                |
 | Opis pojedinih obrazaca            |                  |            |            |            |               |                |
 | Dijagram obrazaca                  |                  |            |            |            |               |                |
 | Sekvencijski dijagrami             |                  |            |            |            |               |                |
 | Opis ostalih zahtjeva              |                  |            |            |            |               |                |
-| Arhitektura i dizajn sustava       |                  |            |            |            |               |                |
-| Baza podataka                      |                  |            |            |            |               |                |
+| Arhitektura i dizajn sustava       |                  |            |            |       4    |               |                |
+| Baza podataka                      |                  |            |            |      5     |               |                |
 | Dijagram razreda                   |                  |            |            |            |               |                |
 | Dijagram stanja                    |                  |            |            |            |               |                |
 | Dijagram aktivnosti                |                  |            |            |            |               |                |
@@ -68,13 +68,13 @@ _**Kontinuirano osvježavanje**_
 | Popis literature                   |                  |            |            |            |               |                |
 | Uređivanje dokumentacije           |                  |            |            |            |               |                |
 | Izrada korisničkog sučelja         |                  |            |            |            |               |                |
-| Izrada programske potpore          |          18        |            |            |            |               |                |
+| Izrada programske potpore          |          18      |            |            |            |               |                |
 | Izrada baze podataka               |                  |            |            |            |               |                |
 | Spajanje s bazom podataka          |                  |            |            |            |               |                |
 | Izrada prezentacije                |                  |            |            |            |               |                |
 | Dizajn korisničkog sučelja         |                  |            |            |            |               |                |
-| Pregledavanje dokumentacije        |           1.5       |            |            |            |               |                |
-| Puštanje aplikacije u pogon        |          5        |            |            |            |               |                |
+| Pregledavanje dokumentacije        |           1.5    |            |            |            |               |                |
+| Puštanje aplikacije u pogon        |          5       |            |            |     17     |               |                |
 
 # Dijagram pregleda promjena 
 
