@@ -53,7 +53,7 @@ _**Kontinuirano osvježavanje**_
 | Dijagram obrazaca                  |                  |            |      2.5   |            |               |                |
 | Sekvencijski dijagrami             |                  |            |     3.5    |            |               |                |
 | Opis ostalih zahtjeva              |                  |      1     |            |            |               |                |
-| Arhitektura i dizajn sustava       |         2        |            |            |       4    |               |                |
+| Arhitektura i dizajn sustava       |         2        |            |            |       5    |               |                |
 | Izrada baze podataka               |                  |            |            |      5     |       3       |                |
 | Spajanje backenda s bazom podataka |         3        |            |            |            |               |                |
 | Dijagram razreda                   |                  |            |      2     |            |               |                |
