@@ -21,5 +21,7 @@
 | 3.6. | Sekvencijski dijagrami | D.Maras | 12.11.2025. |
 | 4.6. | Popravljeno nazivlje u tablicama baze podataka | I.Vučak | 13.11.2025. |
 | 2.4. | Ispravak popisa dionika | V.M.Lulić | 13.11.2025. |
+| 3.7. | Dodani opisi svih slika dijagrama | D.Maras | 13.11.2025. |
+| 4.7. | Dijagram razreda(slike i opis dijagrama)| D.Maras | 13.11.2025. |
 
 *Rev. -> (broj strane na wiki).(broj promjene)
