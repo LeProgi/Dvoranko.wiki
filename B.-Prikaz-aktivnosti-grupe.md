@@ -32,6 +32,30 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 >> * kako pristupamo login stranici
 >> * popis dvorana prebaciti na početnu stranicu
 
+4. sastanak
+* Datum: 12. prosinca 2025.
+* Prisustvovali: V.M.Lulić, B.Navratil, I.Vučak, E.Huljaj, M.Vandek, D.Maras
+* Teme sastanka:
+> * definiran izgled i funkcionalnosti admin i renter(iznajmljivač) stranica
+> * dogovorena logika i izgled zahtjeva za kreiranje nove dvorane
+> * određen način provjere i spremanja podataka adrese pri objavi nove dvorane
+
+5. sastanak
+* Datum: 19. prosinca 2025.
+* Prisustvovali: V.M.Lulić, B.Navratil, I.Vučak, E.Huljaj, M.Vandek, D.Maras
+* Teme sastanka:
+> * provjera do sad napravljenih funkcionalnosti dogovorenih na prošlom sastanku
+> * dogovoren finalni izgled ProfilePage-a ovisno o role-u korisnika
+> * određen način brisanja korisnika i dvorana
+> * diskusija o daljnjem planu 
+
+6. sastanak 
+* Datum: 11. siječnja 2026.
+* Prisustvovali: V.M.Lulić, I.Vučak, E.Huljaj, M.Vandek, D.Maras
+* Teme sastanka:
+> * dogovoren način integracije mail servisa
+> * osmišljen način rezervacije termina uz korištenje Google kalendara
+> * pregledane sve funkcionalnosti te su podijeljene one koje još nisu završene
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
