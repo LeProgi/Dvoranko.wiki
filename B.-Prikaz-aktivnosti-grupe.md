@@ -57,11 +57,20 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 > * osmišljen način rezervacije termina uz korištenje Google kalendara
 > * pregledane sve funkcionalnosti te su podijeljene one koje još nisu završene
 
+7. sastanak 
+* Datum: 18. siječnja 2026.
+* Prisustvovali: V.M.Lulić, E.Huljaj, B.Navratil D.Maras
+* Teme sastanka:
+> * provjera preostalih dorada
+> * podijeljena izrada dokumentacije
+> * diskutirane nedoumice oko pisanja dokumentacije
+> * dogovoreni završni rokovi prije druge predaje
+
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+> Gantt prikaz 
+
+<img width="2168" height="865" alt="image" src="https://github.com/user-attachments/assets/ea61b98b-47d9-496e-aa7e-2f48d7e5fc65" />
+
 
 # Tablica aktivnosti
 
