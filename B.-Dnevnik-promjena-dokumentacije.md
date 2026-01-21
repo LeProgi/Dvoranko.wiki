@@ -27,5 +27,6 @@
 | 2.2. | Dijagram komponenti i dijagram razmještaja| D.Maras | 21.1.2026. |
 | 2.3. | Ispitivanje komponenti | M.Vandek | 21.1.2026. |
 | 2.4. | Upute za puštanje u pogon | I.Vučak | 21.1.2026. |
+| 2.5  | Zaključak i  budući rad   | B. Navratil | 21.1.2026 |
 
 *Rev. -> (ciklus).(broj promjene)
