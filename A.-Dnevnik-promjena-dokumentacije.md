@@ -23,7 +23,7 @@
 | 1.21. | Ispravak popisa dionika | V.M.Lulić | 13.11.2025. |
 | 1.22. | Dodani opisi svih slika dijagrama | D.Maras | 13.11.2025. |
 | 1.23. | Dijagram razreda(slike i opis dijagrama)| D.Maras | 13.11.2025. |
-| 2.1 | Dijagrami stanja i aktivnosti| D.Maras | 21.1.2026. |
-| 2.2 | Dijagram komponenti i dijagram razmještaja| D.Maras | 21.1.2026. |
+| 2.1. | Dijagrami stanja i aktivnosti| D.Maras | 21.1.2026. |
+| 2.2. | Dijagram komponenti i dijagram razmještaja| D.Maras | 21.1.2026. |
 
 *Rev. -> (ciklus).(broj promjene)
