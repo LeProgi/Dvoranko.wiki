@@ -29,5 +29,6 @@
 | 2.4. | Upute za puštanje u pogon | I.Vučak | 21.1.2026. |
 | 2.5. | Zaključak i budući rad | B. Navratil | 21.1.2026. |
 | 2.6. | Arhitektura i dizajn sustava | I.Vučak | 22.1.2026. |
+| 2.7. | Zaključak i budući rad | I.Vučak | 22.1.2026. |
 
 *Rev. -> (ciklus).(broj promjene)
