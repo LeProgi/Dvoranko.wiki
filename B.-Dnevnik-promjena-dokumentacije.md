@@ -23,13 +23,16 @@
 | 1.21. | Ispravak popisa dionika | V.M.Lulić | 13.11.2025. |
 | 1.22. | Dodani opisi svih slika dijagrama | D.Maras | 13.11.2025. |
 | 1.23. | Dijagram razreda(slike i opis dijagrama)| D.Maras | 13.11.2025. |
-| 2.1. | Dijagrami stanja i aktivnosti| D.Maras | 21.1.2026. |
-| 2.2. | Dijagram komponenti i dijagram razmještaja| D.Maras | 21.1.2026. |
-| 2.3. | Ispitivanje komponenti | M.Vandek | 21.1.2026. |
-| 2.4. | Upute za puštanje u pogon | I.Vučak | 21.1.2026. |
-| 2.5. | Zaključak i budući rad | B. Navratil | 21.1.2026. |
-| 2.6. | Arhitektura i dizajn sustava | I.Vučak | 22.1.2026. |
-| 2.7. | Zaključak i budući rad | I.Vučak | 22.1.2026. |
-| 2.8. | Specifikacija zahtjeva sustava | I.Vučak | 22.1.2026. |
+| 2.1. | Tehnologije za implementaciju | E.Huljaj | 19.1.2026. |
+| 2.2. | Dijagrami stanja i aktivnosti| D.Maras | 21.1.2026. |
+| 2.3. | Dijagram komponenti i dijagram razmještaja| D.Maras | 21.1.2026. |
+| 2.4. | Ispitivanje komponenti | M.Vandek | 21.1.2026. |
+| 2.5. | Upute za puštanje u pogon | I.Vučak | 21.1.2026. |
+| 2.6. | Zaključak i budući rad | B. Navratil | 21.1.2026. |
+| 2.7. | Arhitektura i dizajn sustava | I.Vučak | 22.1.2026. |
+| 2.8. | Zaključak i budući rad | I.Vučak | 22.1.2026. |
+| 2.9. | Specifikacija zahtjeva sustava | I.Vučak | 22.1.2026. |
+| 2.10. | Slike korisničkog sučelja | E.Huljaj | 22.1.2026. |
+
 
 *Rev. -> (ciklus).(broj promjene)
