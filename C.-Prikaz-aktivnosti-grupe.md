@@ -69,7 +69,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 # Plan rada
 > Gantt prikaz 
 
-<img width="2168" height="865" alt="image" src="https://github.com/user-attachments/assets/ea61b98b-47d9-496e-aa7e-2f48d7e5fc65" />
+<img style="max-width:100%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/ea61b98b-47d9-496e-aa7e-2f48d7e5fc65" />
 
 
 # Tablica aktivnosti
