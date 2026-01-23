@@ -34,6 +34,7 @@
 | 2.9. | Specifikacija zahtjeva sustava | I.Vučak | 22.1.2026. |
 | 2.10. | Slike korisničkog sučelja | E.Huljaj | 22.1.2026. |
 | 2.11. |Opis tehnologija za ispitivanje | E.Huljaj | 23.1.2026. |
+| 2.12. |Ispitivanje sustava | V.M.Lulić | 23.1.2026. |
 
 
 *Rev. -> (ciklus).(broj promjene)
