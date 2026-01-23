@@ -87,24 +87,24 @@ _**Kontinuirano osvježavanje**_
 | Opis ostalih zahtjeva              |                  |      1     |            |            |               |                |
 | Arhitektura i dizajn sustava       |         2        |            |            |      8     |               |                |
 | Izrada baze podataka               |                  |            |            |      5     |       3       |                |
-| Spajanje backenda s bazom podataka |         3        |            |            |            |               |                |
-| Dijagram razreda                   |                  |            |      2     |            |               |                |
-| Dijagram stanja                    |                  |            |            |            |               |                |
-| Dijagram aktivnosti                |                  |            |            |            |               |                |
-| Dijagram komponenti                |                  |            |            |            |               |                |
-| Učenje tehnologija i alata         |       20         |      4     |            |            |       5       |                |
+| Spajanje backenda s bazom podataka |         3        |            |      1     |            |               |                |
+| Dijagram razreda                   |                  |            |      2.5   |            |               |                |
+| Dijagram stanja                    |                  |            |       5    |            |               |                |
+| Dijagram aktivnosti                |                  |            |       2    |            |               |                |
+| Dijagram komponenti                |                  |            |       2    |            |               |                |
+| Učenje tehnologija i alata         |       20         |      4     |      10    |            |       5       |                |
 | Ispitivanje programskog rješenja   |       12         |            |            |            |       8       |                |
-| Dijagram razmještaja               |                  |            |            |            |               |                |
+| Dijagram razmještaja               |                  |            |       3    |            |               |                |
 | Upute za puštanje u pogon          |                  |            |            |     8      |               |                |
 | Sastanci                           |         10       |     10     |     10     |     10     |      10       |       10       |
 | Zaključak i budući rad             |                  |            |            |      1     |               |       3        |
 | Popis literature                   |                  |            |            |            |               |                |
 | Uređivanje dokumentacije           |        1         |     2      |      1     |      2     |        3      |                |
-| Izrada korisničkog sučelja         |        20        |    30      |            |    46.5    |       25.5    |       20       |
-| Izrada programske potpore          |        42        |            |      9     |    1.5     |       11.5    |                |
+| Izrada korisničkog sučelja         |        20        |    30      |      6     |    46.5    |       25.5    |       20       |
+| Izrada programske potpore          |        42        |            |     38     |    1.5     |       11.5    |                |
 | Izrada prezentacije                |                  |      2     |            |            |               |                |
 | Dizajn korisničkog sučelja         |                  |      4     |            |            |               |       5        |
-| Pregledavanje dokumentacije        |             2    |     1      |      1.5   |            |        2      |                |
+| Pregledavanje dokumentacije        |             2    |     1      |      2     |            |        2      |                |
 | Puštanje aplikacije u pogon        |          5       |            |            |     18     |               |                |
 
 # Dijagram pregleda promjena 
