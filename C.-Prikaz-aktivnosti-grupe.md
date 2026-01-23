@@ -92,7 +92,7 @@ _**Kontinuirano osvježavanje**_
 | Dijagram stanja                    |                  |            |       5    |            |               |                |
 | Dijagram aktivnosti                |                  |            |       2    |            |               |                |
 | Dijagram komponenti                |                  |            |       2    |            |               |                |
-| Učenje tehnologija i alata         |       20         |      4     |      10    |            |       5       |                |
+| Učenje tehnologija i alata         |       20         |      5     |      10    |            |       5       |       5        |
 | Ispitivanje programskog rješenja   |       12         |            |            |            |       8       |                |
 | Dijagram razmještaja               |                  |            |       3    |            |               |                |
 | Upute za puštanje u pogon          |                  |            |            |     8      |               |                |
@@ -100,11 +100,11 @@ _**Kontinuirano osvježavanje**_
 | Zaključak i budući rad             |                  |            |            |      1     |               |       3        |
 | Popis literature                   |                  |            |            |            |               |                |
 | Uređivanje dokumentacije           |        1         |     2      |      1     |      2     |        3      |                |
-| Izrada korisničkog sučelja         |        20        |    30      |      6     |    46.5    |       25.5    |       20       |
+| Izrada korisničkog sučelja         |        20        |    35      |      6     |    46.5    |       25.5    |       30       |
 | Izrada programske potpore          |        42        |            |     38     |    1.5     |       11.5    |                |
 | Izrada prezentacije                |                  |      2     |            |            |               |                |
-| Dizajn korisničkog sučelja         |                  |      4     |            |            |               |       5        |
-| Pregledavanje dokumentacije        |             2    |     1      |      2     |            |        2      |                |
+| Dizajn korisničkog sučelja         |                  |      6     |            |            |               |       5        |
+| Pregledavanje dokumentacije        |             2    |     2      |      2     |            |        2      |                |
 | Puštanje aplikacije u pogon        |          5       |            |            |     18     |               |                |
 
 # Dijagram pregleda promjena 
