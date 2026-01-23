@@ -97,13 +97,13 @@ _**Kontinuirano osvježavanje**_
 | Dijagram razmještaja               |                  |            |            |            |               |                |
 | Upute za puštanje u pogon          |                  |            |            |     8      |               |                |
 | Sastanci                           |         10       |     10     |     10     |     10     |      10       |       10       |
-| Zaključak i budući rad             |                  |            |            |      1     |               |                |
+| Zaključak i budući rad             |                  |            |            |      1     |               |       3        |
 | Popis literature                   |                  |            |            |            |               |                |
 | Uređivanje dokumentacije           |                  |     2      |      1     |      2     |               |                |
-| Izrada korisničkog sučelja         |         1        |    30      |            |    46.5    |               |       10       |
+| Izrada korisničkog sučelja         |         1        |    30      |            |    46.5    |               |       20       |
 | Izrada programske potpore          |          18      |            |      9     |    1.5     |       2       |                |
 | Izrada prezentacije                |                  |      2     |            |            |               |                |
-| Dizajn korisničkog sučelja         |                  |      4     |            |            |               |                |
+| Dizajn korisničkog sučelja         |                  |      4     |            |            |               |       5        |
 | Pregledavanje dokumentacije        |           1.5    |     1      |      1.5   |            |        1      |                |
 | Puštanje aplikacije u pogon        |          5       |            |            |     18     |               |                |
 
