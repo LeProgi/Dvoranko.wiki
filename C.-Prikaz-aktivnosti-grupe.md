@@ -73,8 +73,6 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
-
 
 | Komponente                         | Vid Martin Lulić | Eva Huljaj | Dino Maras | Ivan Vučak | Matija Vandek | Borna Navratil |
 |------------------------------------|------------------|------------|------------|------------|---------------|----------------|
@@ -93,7 +91,7 @@ _**Kontinuirano osvježavanje**_
 | Dijagram aktivnosti                |                  |            |       2    |            |               |                |
 | Dijagram komponenti                |                  |            |       2    |            |               |                |
 | Učenje tehnologija i alata         |       20         |      5     |      10    |            |       5       |       5        |
-| Ispitivanje programskog rješenja   |       12         |            |            |            |       8       |                |
+| Ispitivanje programskog rješenja   |       12         |      3     |            |            |       8       |                |
 | Dijagram razmještaja               |                  |            |       3    |            |               |                |
 | Upute za puštanje u pogon          |                  |            |            |     8      |               |                |
 | Sastanci                           |         10       |     10     |     10     |     10     |      10       |       10       |
