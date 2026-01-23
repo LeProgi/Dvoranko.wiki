@@ -1,4 +1,3 @@
-TO DO 
 
 # Dnevnik sastajanja
 
@@ -93,32 +92,31 @@ _**Kontinuirano osvježavanje**_
 | Dijagram stanja                    |                  |            |            |            |               |                |
 | Dijagram aktivnosti                |                  |            |            |            |               |                |
 | Dijagram komponenti                |                  |            |            |            |               |                |
-| Učenje tehnologija i alata         |       15         |            |            |            |               |                |
+| Učenje tehnologija i alata         |       15         |      4     |            |            |               |                |
 | Ispitivanje programskog rješenja   |                  |            |            |            |               |                |
 | Dijagram razmještaja               |                  |            |            |            |               |                |
 | Upute za puštanje u pogon          |                  |            |            |            |               |                |
-| Sastanci                           |         5        |     5      |     5      |     5      |      5        |       5        |
+| Sastanci                           |         10       |     10     |     10     |     10     |      10       |       10       |
 | Zaključak i budući rad             |                  |            |            |            |               |                |
 | Popis literature                   |                  |            |            |            |               |                |
-| Uređivanje dokumentacije           |                  |            |      1     |            |               |                |
-| Izrada korisničkog sučelja         |         1        |    20      |            |            |               |       10       |
+| Uređivanje dokumentacije           |                  |     2      |      1     |            |               |                |
+| Izrada korisničkog sučelja         |         1        |    30      |            |            |               |       10       |
 | Izrada programske potpore          |          18      |            |      9     |            |       2       |                |
-| Izrada prezentacije                |                  |            |            |            |               |                |
+| Izrada prezentacije                |                  |      2     |            |            |               |                |
 | Dizajn korisničkog sučelja         |                  |      4     |            |            |               |                |
 | Pregledavanje dokumentacije        |           1.5    |     1      |      1.5   |            |        1      |                |
 | Puštanje aplikacije u pogon        |          5       |            |            |     17     |               |                |
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<img style="max-width:100%; height:auto;" alt="Commits over time" src="https://github.com/user-attachments/assets/c89af6a5-54ef-43e8-9f0c-f75d91fdb9a2" />
+
+> Dijagram pregleda promjena nad datotekama projekta, prikaz commitova tijekom trajanja projekta.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Tijekom izrade projekta tim se susreo s nekoliko izazova, među kojima su se istaknuli provođenje ispitivanja aplikacije, učenje novih programskih biblioteka i alata te izrada dokumentacije, s obzirom na to da u početku nije bilo jasno kako je strukturirati i pravilno izraditi.
+Dodatno vrijeme bilo je potrebno za istraživanje, rješavanje tehničkih problema i konfiguraciju alata za testiranje, što je povremeno usporavalo napredak projekta. Unatoč tome, izazovi su uspješno savladani kroz suradnju članova tima i postupno usvajanje novih znanja.
+Kroz rad na projektu stečeno je vrijedno iskustvo u automatiziranom testiranju, organizaciji rada i izradi tehničke dokumentacije, što će biti korisno u budućem radu.
 
 
