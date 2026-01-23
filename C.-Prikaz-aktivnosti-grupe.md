@@ -85,7 +85,7 @@ _**Kontinuirano osvježavanje**_
 | Dijagram obrazaca                  |                  |            |      2.5   |            |               |                |
 | Sekvencijski dijagrami             |                  |            |     3.5    |            |               |                |
 | Opis ostalih zahtjeva              |                  |      1     |            |            |               |                |
-| Arhitektura i dizajn sustava       |         2        |            |            |       5    |               |                |
+| Arhitektura i dizajn sustava       |         2        |            |            |      8     |               |                |
 | Izrada baze podataka               |                  |            |            |      5     |       3       |                |
 | Spajanje backenda s bazom podataka |         3        |            |            |            |               |                |
 | Dijagram razreda                   |                  |            |      2     |            |               |                |
@@ -95,17 +95,17 @@ _**Kontinuirano osvježavanje**_
 | Učenje tehnologija i alata         |       15         |      4     |            |            |               |                |
 | Ispitivanje programskog rješenja   |                  |            |            |            |               |                |
 | Dijagram razmještaja               |                  |            |            |            |               |                |
-| Upute za puštanje u pogon          |                  |            |            |            |               |                |
+| Upute za puštanje u pogon          |                  |            |            |     8      |               |                |
 | Sastanci                           |         10       |     10     |     10     |     10     |      10       |       10       |
-| Zaključak i budući rad             |                  |            |            |            |               |                |
+| Zaključak i budući rad             |                  |            |            |      1     |               |                |
 | Popis literature                   |                  |            |            |            |               |                |
 | Uređivanje dokumentacije           |                  |     2      |      1     |            |               |                |
-| Izrada korisničkog sučelja         |         1        |    30      |            |            |               |       10       |
-| Izrada programske potpore          |          18      |            |      9     |            |       2       |                |
+| Izrada korisničkog sučelja         |         1        |    30      |            |    46.5    |               |       10       |
+| Izrada programske potpore          |          18      |            |      9     |    1.5     |       2       |                |
 | Izrada prezentacije                |                  |      2     |            |            |               |                |
 | Dizajn korisničkog sučelja         |                  |      4     |            |            |               |                |
 | Pregledavanje dokumentacije        |           1.5    |     1      |      1.5   |            |        1      |                |
-| Puštanje aplikacije u pogon        |          5       |            |            |     17     |               |                |
+| Puštanje aplikacije u pogon        |          5       |            |            |     18     |               |                |
 
 # Dijagram pregleda promjena 
 
