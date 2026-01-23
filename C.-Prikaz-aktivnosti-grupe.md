@@ -78,7 +78,7 @@ _**Kontinuirano osvježavanje**_
 
 | Komponente                         | Vid Martin Lulić | Eva Huljaj | Dino Maras | Ivan Vučak | Matija Vandek | Borna Navratil |
 |------------------------------------|------------------|------------|------------|------------|---------------|----------------|
-| Upravljanje projektom              |          5       |            |            |            |               |                |
+| Upravljanje projektom              |          10      |            |            |            |               |                |
 | Opis projektnog zadatka            |                  |      6     |            |            |               |                |
 | Funkcionalni zahtjevi              |          1       |      4.5   |            |     1.5    |      1        |        2       |
 | Opis pojedinih obrazaca            |                  |      1     |      5     |            |               |                |
@@ -92,19 +92,19 @@ _**Kontinuirano osvježavanje**_
 | Dijagram stanja                    |                  |            |            |            |               |                |
 | Dijagram aktivnosti                |                  |            |            |            |               |                |
 | Dijagram komponenti                |                  |            |            |            |               |                |
-| Učenje tehnologija i alata         |       15         |      4     |            |            |               |                |
-| Ispitivanje programskog rješenja   |                  |            |            |            |               |                |
+| Učenje tehnologija i alata         |       20         |      4     |            |            |               |                |
+| Ispitivanje programskog rješenja   |       12         |            |            |            |               |                |
 | Dijagram razmještaja               |                  |            |            |            |               |                |
 | Upute za puštanje u pogon          |                  |            |            |     8      |               |                |
 | Sastanci                           |         10       |     10     |     10     |     10     |      10       |       10       |
 | Zaključak i budući rad             |                  |            |            |      1     |               |       3        |
 | Popis literature                   |                  |            |            |            |               |                |
-| Uređivanje dokumentacije           |                  |     2      |      1     |      2     |               |                |
-| Izrada korisničkog sučelja         |         1        |    30      |            |    46.5    |               |       20       |
-| Izrada programske potpore          |          18      |            |      9     |    1.5     |       2       |                |
+| Uređivanje dokumentacije           |        1         |     2      |      1     |      2     |               |                |
+| Izrada korisničkog sučelja         |        20        |    30      |            |    46.5    |               |       20       |
+| Izrada programske potpore          |        42        |            |      9     |    1.5     |       2       |                |
 | Izrada prezentacije                |                  |      2     |            |            |               |                |
 | Dizajn korisničkog sučelja         |                  |      4     |            |            |               |       5        |
-| Pregledavanje dokumentacije        |           1.5    |     1      |      1.5   |            |        1      |                |
+| Pregledavanje dokumentacije        |             2    |     1      |      1.5   |            |        1      |                |
 | Puštanje aplikacije u pogon        |          5       |            |            |     18     |               |                |
 
 # Dijagram pregleda promjena 
