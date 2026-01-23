@@ -99,7 +99,7 @@ _**Kontinuirano osvježavanje**_
 | Sastanci                           |         10       |     10     |     10     |     10     |      10       |       10       |
 | Zaključak i budući rad             |                  |            |            |      1     |               |       3        |
 | Popis literature                   |                  |            |            |            |               |                |
-| Uređivanje dokumentacije           |        1         |     2      |      1     |      2     |        3      |                |
+| Uređivanje dokumentacije           |        1         |     3      |      1     |      2     |        3      |                |
 | Izrada korisničkog sučelja         |        20        |    35      |      6     |    46.5    |       25.5    |       30       |
 | Izrada programske potpore          |        42        |            |     38     |    1.5     |       11.5    |                |
 | Izrada prezentacije                |                  |      2     |            |            |               |                |
